@@ -24,9 +24,9 @@ Confluence : documentation des User Stories
 ## Liens vers les diagrammes et la documentation Confluence
 - lien vers le 1er diagramme : <br> <img width="682" height="722" alt="Diagramme de cas d&#39;utilisation drawio" src="https://github.com/user-attachments/assets/e3c45e65-7deb-456c-9a7f-baf296edad7e" /> <br>
 <br>
-- lien vers le 2ème diagramme : <br> <img width="516" height="549" alt="Diagramme des classes drawio" src="https://github.com/user-attachments/assets/0e8dc5e5-a7ae-4d30-97cf-ad0d0a4fb21e" /> <br> <br>
+- lien vers le 2ème diagramme : <br> <img width="992" height="1055" alt="Gemini_Generated_Image_4efa64dd0697f5a8" src="https://github.com/user-attachments/assets/510d07a8-46cb-4d8b-82d5-0a478b16fdc8" /> <br> <br>
 <br>
-- lien vers le troisième diagramme : <br> <img width="627" height="1224" alt="Diagramme des séquences drawio" src="https://github.com/user-attachments/assets/c9ccb0e5-c675-4cbe-8e0d-292eedbbdea5" /> <br>
+- lien vers le troisième diagramme : <br> <img width="704" height="1374" alt="Gemini_Generated_Image_4efa64dd0697f5a8 (1)" src="https://github.com/user-attachments/assets/3af46ca0-0cd8-4556-acd0-3a4bd1b2be33" /> <br>
 <br> <br>
 - lien vers la documentation : https://campusconnectgroupe4.atlassian.net/wiki/spaces/CCG4/overview?homepageId=295107
 
